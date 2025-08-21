@@ -1,0 +1,445 @@
+/* 
+    C.Tech E-commerce Website
+    Custom CSS Styles
+*/
+
+/* Color Variables */
+:root {
+    --orangered: #ff4500;
+    --green: #2e8b57;
+    --darkblue: #00008b;
+    --light-gray: #f8f9fa;
+    --medium-gray: #e9ecef;
+    --dark-gray: #343a40;
+}
+
+/* General Styles */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: #333;
+    background-color: #f9f9f9;
+}
+
+a {
+    text-decoration: none;
+    transition: all 0.3s ease;
+}
+
+a:hover {
+    opacity: 0.85;
+}
+
+/* Text Colors */
+.text-orangered {
+    color: var(--orangered) !important;
+}
+
+.text-green {
+    color: var(--green) !important;
+}
+
+.text-darkblue {
+    color: var(--darkblue) !important;
+}
+
+/* Background Colors */
+.bg-orangered {
+    background-color: var(--orangered) !important;
+}
+
+.bg-green {
+    background-color: var(--green) !important;
+}
+
+.bg-darkblue {
+    background-color: var(--darkblue) !important;
+}
+
+/* Buttons */
+.btn-orangered {
+    background-color: var(--orangered);
+    border-color: var(--orangered);
+    color: white;
+}
+
+.btn-orangered:hover {
+    background-color: #e03e00;
+    border-color: #e03e00;
+    color: white;
+}
+
+.btn-green {
+    background-color: var(--green);
+    border-color: var(--green);
+    color: white;
+}
+
+.btn-green:hover {
+    background-color: #267349;
+    border-color: #267349;
+    color: white;
+}
+
+.btn-darkblue {
+    background-color: var(--darkblue);
+    border-color: var(--darkblue);
+    color: white;
+}
+
+.btn-darkblue:hover {
+    background-color: #000077;
+    border-color: #000077;
+    color: white;
+}
+
+/* Header Styles */
+.top-bar {
+    font-size: 0.9rem;
+}
+
+.logo h1 {
+    font-size: 2.2rem;
+    font-weight: 700;
+}
+
+.search-form .form-control {
+    border-radius: 0;
+    border-top-left-radius: 4px;
+    border-bottom-left-radius: 4px;
+}
+
+.search-form .btn {
+    border-radius: 0;
+    border-top-right-radius: 4px;
+    border-bottom-right-radius: 4px;
+}
+
+.cart-icon {
+    display: inline-block;
+}
+
+.navbar {
+    padding: 0;
+}
+
+.navbar-dark .navbar-nav .nav-link {
+    color: rgba(255, 255, 255, 0.85);
+    padding: 1rem;
+    font-weight: 500;
+}
+
+.navbar-dark .navbar-nav .nav-link:hover {
+    color: white;
+    background-color: rgba(0, 0, 0, 0.1);
+}
+
+/* Hero Section */
+.hero-section {
+    background-size: cover;
+    background-position: center;
+    color: white;
+    padding: 100px 0;
+    position: relative;
+}
+
+.hero-section::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.5);
+}
+
+.hero-content {
+    position: relative;
+    z-index: 1;
+}
+
+/* Product Cards */
+.product-card {
+    border: none;
+    box-shadow: 0 0.125rem 0.25rem rgba(0, 0, 0, 0.075);
+    transition: all 0.3s ease;
+    margin-bottom: 1.5rem;
+}
+
+.product-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 0.5rem 1rem rgba(0, 0, 0, 0.15);
+}
+
+.product-card .card-img-top {
+    height: 200px;
+    object-fit: cover;
+}
+
+.product-card .card-title {
+    font-size: 1.1rem;
+    font-weight: 600;
+}
+
+.product-card .price {
+    font-size: 1.2rem;
+    font-weight: 700;
+    color: var(--orangered);
+}
+
+.product-card .category {
+    font-size: 0.85rem;
+    color: #6c757d;
+}
+
+/* Featured Section */
+.section-title {
+    position: relative;
+    margin-bottom: 2rem;
+    padding-bottom: 0.5rem;
+}
+
+.section-title::after {
+    content: '';
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    width: 50px;
+    height: 3px;
+    background-color: var(--orangered);
+}
+
+/* Category Cards */
+.category-card {
+    position: relative;
+    overflow: hidden;
+    border-radius: 0.5rem;
+    margin-bottom: 1.5rem;
+}
+
+.category-card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    transition: all 0.5s ease;
+}
+
+.category-card:hover img {
+    transform: scale(1.1);
+}
+
+.category-card .category-content {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    padding: 1rem;
+    background: linear-gradient(to top, rgba(0, 0, 0, 0.8), transparent);
+    color: white;
+}
+
+/* Testimonials */
+.testimonial-card {
+    background-color: white;
+    border-radius: 0.5rem;
+    padding: 1.5rem;
+    box-shadow: 0 0.125rem 0.25rem rgba(0, 0, 0, 0.075);
+}
+
+.testimonial-card .quote {
+    font-size: 1.1rem;
+    font-style: italic;
+    margin-bottom: 1rem;
+}
+
+.testimonial-card .author {
+    display: flex;
+    align-items: center;
+}
+
+.testimonial-card .author img {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    margin-right: 1rem;
+}
+
+/* Product Detail */
+.product-detail .product-image {
+    width: 100%;
+    height: 400px;
+    object-fit: cover;
+    border-radius: 0.5rem;
+}
+
+.product-detail .product-title {
+    font-size: 2rem;
+    font-weight: 700;
+    margin-bottom: 0.5rem;
+}
+
+.product-detail .product-price {
+    font-size: 1.8rem;
+    font-weight: 700;
+    color: var(--orangered);
+    margin-bottom: 1rem;
+}
+
+.product-detail .product-category {
+    font-size: 1rem;
+    color: #6c757d;
+    margin-bottom: 1rem;
+}
+
+.product-detail .product-description {
+    margin-bottom: 1.5rem;
+}
+
+.product-detail .quantity-input {
+    width: 80px;
+}
+
+/* Cart Styles */
+.cart-table th {
+    background-color: var(--light-gray);
+}
+
+.cart-table .product-img {
+    width: 80px;
+    height: 80px;
+    object-fit: cover;
+}
+
+.cart-summary {
+    background-color: var(--light-gray);
+    padding: 1.5rem;
+    border-radius: 0.5rem;
+}
+
+/* Checkout Styles */
+.checkout-steps {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 2rem;
+}
+
+.checkout-step {
+    flex: 1;
+    text-align: center;
+    padding: 1rem;
+    background-color: var(--medium-gray);
+    position: relative;
+}
+
+.checkout-step.active {
+    background-color: var(--green);
+    color: white;
+}
+
+.checkout-step:not(:last-child)::after {
+    content: '';
+    position: absolute;
+    top: 50%;
+    right: -10px;
+    width: 20px;
+    height: 2px;
+    background-color: var(--medium-gray);
+    z-index: 1;
+}
+
+.checkout-step.active:not(:last-child)::after {
+    background-color: var(--green);
+}
+
+/* Account Styles */
+.account-sidebar {
+    background-color: var(--light-gray);
+    padding: 1.5rem;
+    border-radius: 0.5rem;
+}
+
+.account-sidebar .nav-link {
+    color: var(--dark-gray);
+    padding: 0.75rem 1rem;
+    border-radius: 0.25rem;
+    margin-bottom: 0.5rem;
+}
+
+.account-sidebar .nav-link:hover,
+.account-sidebar .nav-link.active {
+    background-color: var(--darkblue);
+    color: white;
+}
+
+/* Admin Styles */
+.admin-sidebar {
+    background-color: var(--darkblue);
+    color: white;
+    min-height: calc(100vh - 56px);
+}
+
+.admin-sidebar .nav-link {
+    color: rgba(255, 255, 255, 0.85);
+    padding: 0.75rem 1rem;
+    border-radius: 0;
+    border-left: 3px solid transparent;
+}
+
+.admin-sidebar .nav-link:hover,
+.admin-sidebar .nav-link.active {
+    background-color: rgba(255, 255, 255, 0.1);
+    color: white;
+    border-left-color: var(--orangered);
+}
+
+.admin-content {
+    padding: 1.5rem;
+}
+
+.admin-card {
+    border-radius: 0.5rem;
+    box-shadow: 0 0.125rem 0.25rem rgba(0, 0, 0, 0.075);
+    margin-bottom: 1.5rem;
+}
+
+.admin-card .card-header {
+    background-color: var(--light-gray);
+    border-bottom: none;
+    font-weight: 600;
+}
+
+/* Form Styles */
+.form-control:focus {
+    border-color: var(--orangered);
+    box-shadow: 0 0 0 0.25rem rgba(255, 69, 0, 0.25);
+}
+
+/* Responsive Styles */
+@media (max-width: 767.98px) {
+    .hero-section {
+        padding: 60px 0;
+    }
+    
+    .hero-content h1 {
+        font-size: 2rem;
+    }
+    
+    .product-card .card-img-top {
+        height: 180px;
+    }
+    
+    .product-detail .product-image {
+        height: 300px;
+    }
+    
+    .checkout-steps {
+        flex-direction: column;
+    }
+    
+    .checkout-step:not(:last-child) {
+        margin-bottom: 1rem;
+    }
+    
+    .checkout-step:not(:last-child)::after {
+        display: none;
+    }
+}
