@@ -16,10 +16,10 @@ require_once 'includes/header.php';
 </section>
 
 <!-- Featured Products Section -->
-<section class="py-5">
-    <div class="container">
+<section class="py-5 bg-secondary">
+    <div class="container ">
         <h2 class="section-title">Featured Materials</h2>
-        <div class="row">
+        <div class="row ">
             <?php
             $featured_products = get_featured_products(8);
             
@@ -29,7 +29,7 @@ require_once 'includes/header.php';
                 foreach ($featured_products as $product) {
                     ?>
                     <div class="col-md-3 col-sm-6">
-                        <div class="card product-card">
+                        <div class="card product-card ">
                             <img src="<?php echo !empty($product['image']) ? $product['image'] : 'https://via.placeholder.com/300x200?text=C.Tech'; ?>" class="card-img-top" alt="<?php echo $product['name']; ?>">
                             <div class="card-body">
                                 <h5 class="card-title"><?php echo $product['name']; ?></h5>
@@ -37,7 +37,7 @@ require_once 'includes/header.php';
                                 <p class="price mb-3">₦<?php echo number_format($product['price'], 2); ?></p>
                                 <div class="d-flex justify-content-between">
                                     <a href="product.php?id=<?php echo $product['id']; ?>" class="btn btn-sm btn-outline-darkblue">View Details</a>
-                                    <a href="add_to_cart.php?id=<?php echo $product['id']; ?>" class="btn btn-sm btn-orangered">Add to Cart</a>
+                                    <a href="add_to_cart.php?id=<?php echo $product['id']; ?>" class="btn btn-sm btn-success">Add to Cart</a>
                                 </div>
                             </div>
                         </div>
@@ -48,7 +48,7 @@ require_once 'includes/header.php';
             ?>
         </div>
         <div class="text-center mt-4">
-            <a href="products.php" class="btn btn-outline-darkblue">View All Products</a>
+            <a href="products.php" class="btn btn-outline-darkblue text-white">View All Products</a>
         </div>
     </div>
 </section>
@@ -71,7 +71,7 @@ require_once 'includes/header.php';
                             <img src="https://source.unsplash.com/random/600x400/?<?php echo urlencode($category['name']); ?>" alt="<?php echo $category['name']; ?>">
                             <div class="category-content">
                                 <h3><?php echo $category['name']; ?></h3>
-                                <a href="category.php?id=<?php echo $category['id']; ?>" class="btn btn-sm btn-light">Explore</a>
+                                <a href="category.php?id=<?php echo $category['id']; ?>" class="btn btn-sm btn-success ">Explore</a>
                             </div>
                         </div>
                     </div>
@@ -84,26 +84,26 @@ require_once 'includes/header.php';
 </section>
 
 <!-- Features Section -->
-<section class="py-5">
+<section class="py-5 bg-white">
     <div class="container">
         <h2 class="section-title">Why Choose C.Tech?</h2>
-        <div class="row">
+        <div class="row g-4">
             <div class="col-md-4 mb-4">
-                <div class="text-center">
+                <div class="text-center card  bg-light shadow-sm ">
                     <i class="fas fa-check-circle fa-3x text-green mb-3"></i>
                     <h4>Quality Assured</h4>
                     <p>All our project materials are thoroughly reviewed and verified by experts to ensure the highest quality.</p>
                 </div>
             </div>
-            <div class="col-md-4 mb-4">
-                <div class="text-center">
+            <div class="col-md-4 mb-4 ">
+                <div class="text-center card  bg-light shadow-sm">
                     <i class="fas fa-bolt fa-3x text-orangered mb-3"></i>
                     <h4>Instant Download</h4>
                     <p>Get immediate access to your purchased materials. No waiting time, download instantly after payment.</p>
                 </div>
             </div>
-            <div class="col-md-4 mb-4">
-                <div class="text-center">
+            <div class="col-md-4 ">
+                <div class="text-center card  bg-light shadow-sm pb-4">
                     <i class="fas fa-headset fa-3x text-darkblue mb-3"></i>
                     <h4>24/7 Support</h4>
                     <p>Our customer support team is always available to assist you with any questions or issues.</p>
