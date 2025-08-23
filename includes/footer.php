@@ -2,7 +2,7 @@
     </main>
 
     <!-- Footer -->
-    <footer class="bg-darkblue text-white pt-5 pb-3">
+    <footer class="bg-black text-white pt-5 pb-3">
         <div class="container">
             <div class="row">
                 <div class="col-md-4 mb-4">

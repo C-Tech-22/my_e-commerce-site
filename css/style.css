@@ -5,9 +5,9 @@
 
 /* Color Variables */
 :root {
-    --orangered: #ff4500;
+    --orangered: #e31e00;
     --green: #2e8b57;
-    --darkblue: #00008b;
+    --darkblue: #000076;
     --light-gray: #f8f9fa;
     --medium-gray: #e9ecef;
     --dark-gray: #343a40;
@@ -413,6 +413,13 @@ a:hover {
     box-shadow: 0 0 0 0.25rem rgba(255, 69, 0, 0.25);
 }
 
+/* register styling */
+#register-content{
+
+    background-image: url('../images/login-bg.jpg');
+    background-position: center center;
+    background-size: cover;
+}
 /* Responsive Styles */
 @media (max-width: 767.98px) {
     .hero-section {

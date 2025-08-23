@@ -46,20 +46,20 @@ start_session_if_not_started();
                 <div class="row align-items-center">
                     <div class="col-md-3">
                         <a href="index.php" class="logo">
-                            <h1 class="m-0 text-orangered fw-bold">C.Tech</h1>
+                            <h1 class="m-0 text-orangered fw-bold"><span class="text-darkblue">C.</span>Tech</h1>
                         </a>
                     </div>
                     <div class="col-md-6">
                         <form action="search.php" method="GET" class="search-form">
                             <div class="input-group">
                                 <input type="text" name="keyword" class="form-control" placeholder="Search for project materials...">
-                                <button type="submit" class="btn btn-orangered"><i class="fas fa-search"></i></button>
+                                <button type="submit" class="btn btn-secondary"><i class="fas fa-search"></i></button>
                             </div>
                         </form>
                     </div>
                     <div class="col-md-3 text-end">
                         <a href="cart.php" class="cart-icon position-relative">
-                            <i class="fas fa-shopping-cart fa-2x text-darkblue"></i>
+                            <i class="fas fa-shopping-cart fa-2x text-orangered"></i>
                             <?php if (isset($_SESSION['cart']) && count($_SESSION['cart']) > 0): ?>
                                 <span class="badge bg-orangered position-absolute top-0 start-100 translate-middle rounded-pill">
                                     <?php echo count($_SESSION['cart']); ?>
@@ -72,7 +72,7 @@ start_session_if_not_started();
         </div>
 
         <!-- Navigation -->
-        <nav class="navbar navbar-expand-lg navbar-dark bg-darkblue">
+        <nav class="navbar navbar-expand-lg navbar-dark bg-black">
             <div class="container">
                 <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
                     <span class="navbar-toggler-icon"></span>
@@ -105,13 +105,13 @@ start_session_if_not_started();
                             <a class="nav-link" href="contact.php">Contact Us</a>
                         </li>
                     </ul>
-                    <?php if (is_admin()): ?>
-                        <a href="admin/index.php" class="btn btn-sm btn-light ms-2">Admin Panel</a>
-                    <?php endif; ?>
+                    <?php //if (is_admin()): ?>
+                        <!-- <a href="admin/index.php" class="btn btn-sm btn-light ms-2">Admin Panel</a> -->
+                    <?php //endif; ?>
                 </div>
             </div>
         </nav>
     </header>
     <!-- Main Content -->
-    <main class="py-4">
-        <div class="container">
+    <!-- <main class="py-4"  > -->
+        <!-- <div class="container-lg"> -->
