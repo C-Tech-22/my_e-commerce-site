@@ -87,7 +87,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
 <div class="row justify-content-center">
     <div class="col-md-5">
         <div class="card shadow-sm">
-            <div class="card-header bg-darkblue text-white">
+            <div class="card-header bg-success text-white">
                 <h4 class="mb-0">Login to Your Account</h4>
             </div>
             <div class="card-body">
@@ -135,7 +135,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
                     </div>
                     
                     <div class="d-grid">
-                        <button type="submit" class="btn btn-orangered">Login</button>
+                        <button type="submit" class="btn btn-darkblue">Login</button>
                     </div>
                 </form>
                 

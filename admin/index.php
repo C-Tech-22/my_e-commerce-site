@@ -129,7 +129,7 @@ $sales_amounts_json = json_encode($sales_amounts);
                     <hr>
                     <div class="dropdown">
                         <a href="#" class="d-flex align-items-center text-white text-decoration-none dropdown-toggle" id="dropdownUser1" data-bs-toggle="dropdown" aria-expanded="false">
-                            <img src="https://github.com/mdo.png" alt="Admin" width="32" height="32" class="rounded-circle me-2">
+                            <img src="https://github.com/C-Tech-22.png" alt="Admin" width="32" height="32" class="rounded-circle me-2">
                             <strong><?php echo $_SESSION['username']; ?></strong>
                         </a>
                         <ul class="dropdown-menu dropdown-menu-dark text-small shadow" aria-labelledby="dropdownUser1">
@@ -147,7 +147,7 @@ $sales_amounts_json = json_encode($sales_amounts);
                     <h1 class="h2">Dashboard</h1>
                     <div class="btn-toolbar mb-2 mb-md-0">
                         <div class="btn-group me-2">
-                            <a href="../index.php" class="btn btn-sm btn-outline-secondary">View Site</a>
+                            <a href="../admin/index.php" class="btn btn-sm btn-outline-secondary">View Site</a>
                         </div>
                     </div>
                 </div>

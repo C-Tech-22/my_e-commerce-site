@@ -14,6 +14,19 @@ if (!is_logged_in() || !is_admin()) {
 $success_message = '';
 $error_message = '';
 
+$category_id = isset($_GET['category']) ? (int)$_GET['category'] : 0;
+
+if ($category_id > 0) {
+    // Get products for selected category
+    $sql = "SELECT * FROM products WHERE category_id = $category_id";
+} else {
+    // Get all products
+    $sql = "SELECT * FROM products";
+}
+$result = $conn->query($sql);
+$products = $result ? $result->fetch_all(MYSQLI_ASSOC) : [];
+
+
 // Handle product deletion
 if (isset($_GET['delete']) && !empty($_GET['delete'])) {
     $product_id = (int) $_GET['delete'];

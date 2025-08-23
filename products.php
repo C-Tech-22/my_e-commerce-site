@@ -35,7 +35,7 @@ if ($result->num_rows > 0) {
 }
 ?>
 
-<div class="row">
+<div class="row  px-5 py-5">
     <div class="col-md-3">
         <div class="card mb-4">
             <div class="card-header bg-darkblue text-white">

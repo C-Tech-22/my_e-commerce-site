@@ -4,10 +4,10 @@ require_once 'includes/header.php';
 
 <!-- Hero Section -->
 <section class="hero-section" style="background-image: url('https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1470&q=80');">
-    <div class="container">
+    <div class="container t-center">
         <div class="row">
             <div class="col-md-8 hero-content">
-                <h1 class="display-4 fw-bold mb-4">Quality Project Materials for Your Success</h1>
+                <h1 class="display-4 fw-bold mb-4 ">Quality Project Materials for Your Success</h1>
                 <p class="lead mb-4">Find the perfect resources for your academic and professional projects. C.Tech offers a wide range of high-quality materials to help you excel.</p>
                 <a href="products.php" class="btn btn-orangered btn-lg">Explore Materials</a>
             </div>
